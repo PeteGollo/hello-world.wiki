@@ -1,7 +1,9 @@
 # Forum Etiquette
 
 
-## Please follow these guidelines for considerate communication. Some are especially important for people with ME/CFS, who often have brain-fog, cognitive or neurological problems that make reading and perception difficult.
+## Please follow these guidelines for considerate communication. 
+
+## Some are especially important for people with ME/CFS, who often have brain-fog, cognitive or neurological problems that make reading and perception difficult.
 
 * Please read the forum rules, which are designed to keep the forum a safe and pleasant place.
 
